@@ -1,0 +1,19 @@
+<script>
+    var n=parseInt(prompt("Enter the number"));
+    var square=n*n;
+    var sum=0;
+    var temp=square;
+
+    while(square>0){
+        r=square%10;
+        sum=sum+r;
+        square=parseInt(square/10);
+    }
+    if(n==sum){
+        document.write(n + " is a Neon Number");
+    }
+    else{
+        document.write(n + " is Not a Neon Number");
+    }
+    
+</script>
